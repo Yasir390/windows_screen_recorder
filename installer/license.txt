@@ -1,0 +1,19 @@
+Kaptura - free screen recorder and video trimmer
+
+Kaptura is free to use. It does not add watermarks and has no time limit.
+Recordings stay on your computer; Kaptura does not upload anything.
+
+Third-party software included:
+
+- FFmpeg (https://ffmpeg.org), licensed under the GNU Lesser General Public
+  License (LGPL) version 2.1 or later. The full license text is installed in
+  the "ffmpeg" folder. FFmpeg source code is available at
+  https://github.com/FFmpeg/FFmpeg and the build used comes from
+  https://github.com/BtbN/FFmpeg-Builds.
+- libmpv via media_kit (LGPL), used for video playback.
+- Flutter engine (BSD-style license).
+- Microsoft Visual C++ runtime libraries (redistributable).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
